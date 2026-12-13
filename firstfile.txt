@@ -1,11 +1,18 @@
 # Linux For Devops :
         **Day-1**
 -How does the Internet work?
+
 -What is the server?
+
 -Different Between the web server and the application server?
+
 -Types of application?
+
 -What are standalone application?
+
 -What are web application?
+
 -What is application support?
+
 -What is application maintainance?
 
